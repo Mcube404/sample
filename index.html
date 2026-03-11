@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoRoyal | Premium Product Discovery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html">GoRoyal</a>
+    <form id="header-search" class="search-form" role="search">
+      <input type="search" id="search-input" placeholder="Search products, categories, personas..." aria-label="Search" required />
+      <button type="submit">Search</button>
+    </form>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Open menu">☰</button>
+    <nav id="main-nav" class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="archive.html">Archive</a>
+      <a href="advertise.html">Advertise</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <nav id="breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
+
+    <section>
+      <h1>Discover Premium Products by Persona</h1>
+      <div class="carousel-wrap">
+        <button id="carousel-prev" class="carousel-btn" aria-label="Previous">‹</button>
+        <div id="persona-carousel" class="carousel-track"></div>
+        <button id="carousel-next" class="carousel-btn" aria-label="Next">›</button>
+      </div>
+    </section>
+
+    <section class="feed-section">
+      <div class="section-header">
+        <h2>Social Discovery Feed</h2>
+        <button class="ghost-btn" id="refresh-feed" type="button">Refresh feed</button>
+      </div>
+      <div id="social-feed" class="social-grid"></div>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

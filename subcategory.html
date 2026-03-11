@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GoRoyal | Results</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="subcategory">
+  <header class="site-header">
+    <a class="brand" href="index.html">GoRoyal</a>
+    <form id="header-search" class="search-form" role="search">
+      <input type="search" id="search-input" placeholder="Search products, categories, personas..." aria-label="Search" required />
+      <button type="submit">Search</button>
+    </form>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Open menu">☰</button>
+    <nav id="main-nav" class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="archive.html">Archive</a>
+      <a href="advertise.html">Advertise</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <nav id="breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
+    <h1 id="results-title">Product Results</h1>
+    <div class="results-layout">
+      <section>
+        <h2>Top Rated</h2>
+        <div id="top-rated-grid" class="product-grid"></div>
+      </section>
+      <section>
+        <h2>Sponsored</h2>
+        <div id="sponsored-grid" class="product-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
